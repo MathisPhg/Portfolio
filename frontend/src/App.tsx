@@ -7,10 +7,10 @@ const Contact = lazy(() => import('./pages/Contact/Contact'))
 const Projects = lazy(() => import('./pages/Projects/Projects'))
 
 function App() {
-  const [tab, changeTab] = useState<'Home' | 'Contact' | 'Projects'>('Home')
+  const [tab, changeTab] = useState('Home')
   return (
     <>
-      <Header changeTab={changeTab} />
+      <Header activeTab={tab} changeTab={changeTab} />
       <main>
         <Suspense fallback={<p>Chargement...</p>}>
           {tab === 'Home' && <Home />}
