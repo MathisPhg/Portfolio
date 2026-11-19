@@ -1,21 +1,22 @@
 import TabBtn from "../Bouton/TabBtn/TabBtn"
 
-export default function Header({changeTab}) {
+type PageTab = 'Home' | 'Projects' | 'Contact'
 
+export default function Header({ changeTab }: { changeTab: (tab: PageTab) => void }) {
     return (
         <header>
             <TabBtn
                 text="Accueil"
-                event={() => {changeTab("Home")}}
+                event={() => changeTab('Home')}
             />
             <TabBtn
                 text="Projets"
-                event={() => {changeTab("Projects")}}
+                event={() => changeTab('Projects')}
             />
             <TabBtn
                 text="Contact"
-                event={() => {changeTab("Contact")}}
+                event={() => changeTab('Contact')}
             />
         </header>
     )
-};
+}
