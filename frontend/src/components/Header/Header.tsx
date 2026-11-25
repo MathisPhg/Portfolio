@@ -3,6 +3,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faBars, faFolder, faXmark } from "@fortawesome/free-solid-svg-icons"
 import TabBtn from "../Bouton/TabBtn/TabBtn"
 import Name from "../Name/Name"
+import Dashboard from "../../pages/Dashboard/Dashboard"
 
 
 const tabs: { text: string; value: string }[] = [
@@ -29,7 +30,7 @@ export default function Header({ activeTab, changeTab }: HeaderProps) {
             <nav
                 className="mx-auto hidden h-full items-end gap-2 px-4 pt-5 sm:flex sm:px-8"
             >
-                <Name globalStyle="mr-10 py-5" Title="" subTitle="" ></Name>
+                <Name globalStyle="mr-10 py-5" Title="" subTitle="" event={() => selectTab("Dashboard")}></Name>
                 {tabs.map(({ text, value }) => (
                     <TabBtn
                         key={value}
