@@ -120,6 +120,6 @@ Un simple formulaire avec :
 
 Les mêmes pages mais avec un Bouton "Edit" qui ouvre un Pop-Up avec les Parametre de modification
 
-dans la page projet le bouton sera sur chaque projet afficher et leur page détaille et pour les filtre le bouton sera sur le pop-up de selection des filtres
+dans la page projet le bouton sera sur chaque projet afficher et leur page détaille et pour les filtre le bouton sera sur le pop-up de selection des filtresé
 
 Pour les texte il y aura un éditeur de texte enrichi

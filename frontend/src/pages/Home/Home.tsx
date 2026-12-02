@@ -5,18 +5,13 @@ import type { Profil } from "../../type/Profil";
 
 export default function Home() {
 
-    const [profil, setProfil] = useState<Profil[] | null>(null);
-    const [skills, setSkills] = useState<Profil[] | null>(null);
+    const [profil, setProfil] = useState<Profil | null>(null);
+    // const [skills, setSkills] = useState<Profil[] | null>(null);
 
     useEffect(() => {
-        fetchData<Profil[]>("profil")
+        fetchData<Profil>("profil")
         .then(setProfil)
         .catch(console.error);
-
-        fetchData<skills[]>("skills")
-        .then(setProfil)
-        .catch(console.error);
-
     }, []);
 
 
@@ -27,8 +22,8 @@ export default function Home() {
 
     return (
         <>
-        <p>{profil[0].Name}</p>
-        <p>{profil[0].Description}</p>
+        <p>{profil.name}</p>
+        <p>{profil.description}</p>
         </>
     )
 }

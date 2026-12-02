@@ -1,8 +1,8 @@
-const ProfilModel = require("../models/profil.model")
+const ProfilRepo = require("../repository/profil.repository");
 
 async function getAll(req,res) {
     try {
-        const profil = await ProfilModel.getAll()
+        const profil = await ProfilRepo.getAll()
         res.json(profil);
     } catch {
         res.status(500).json({

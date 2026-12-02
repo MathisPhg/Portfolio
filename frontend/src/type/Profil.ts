@@ -1,5 +1,10 @@
 export type Profil = {
-    Name: string;
-    Description: string;
-    id: number;
+  id: number;
+  name: string;
+  description: string;
+  email: string;
+  phone: string;
+  github: string;
+  cv: string;
+  id_picture: number;
 };
