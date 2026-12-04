@@ -1,19 +1,11 @@
-import { useEffect, useState } from "react";
-import {fetchData} from "../../service/api"
+import { fetchProfil } from "../../service/profil.service";
+import { useFetchData } from "../../hooks/useFetchData";
 import type { Profil } from "../../type/Profil";
 
 
 export default function Home() {
 
-    const [profil, setProfil] = useState<Profil | null>(null);
-    // const [skills, setSkills] = useState<Profil[] | null>(null);
-
-    useEffect(() => {
-        fetchData<Profil>("profil")
-        .then(setProfil)
-        .catch(console.error);
-    }, []);
-
+    const profil = useFetchData<Profil>(fetchProfil);
 
 
     if (!profil) {

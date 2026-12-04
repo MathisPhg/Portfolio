@@ -9,21 +9,19 @@ const Dashboard = lazy(() => import("./pages/Dashboard/Dashboard"))
 
 function App() {
   const [tab, changeTab] = useState("Home")
-
-  // const pages = {
-  //   Home: Home,
-  //   Projects: Projects,
-  //   Contact: Contact
-  // };
-
-  // const CurrentPage = pages[tab];
+  const [isDashboardOpen, setIsDashboardOpen] = useState(false)
 
   return (
     <>
-      <Header activeTab={tab} changeTab={changeTab} />
+      <Header
+        activeTab={tab}
+        changeTab={changeTab}
+        isDashboardOpen={isDashboardOpen}
+        openDashboard={() => setIsDashboardOpen(true)}
+      />
       <main>
         <Suspense fallback={<p>Chargement...</p>}>
-          {tab === "Dashboard" && <Dashboard />}
+          {isDashboardOpen && <Dashboard onClose={() => setIsDashboardOpen(false)} />}
           {tab === "Home" && <Home />}
           {tab === "Contact" && <Contact />}
           {tab === "Projects" && <Projects />}
