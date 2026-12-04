@@ -4,11 +4,7 @@ const profilController = require("../controllers/profil.controller")
 
 const router = express.Router();
 
-router.use(cors({
-    origin: "http://localhost:5173"
-}));
-router.use(express.json());
-
 router.get("/", profilController.getAll);
+router.put("/", profilController.updateProfil)
 
 module.exports = router;

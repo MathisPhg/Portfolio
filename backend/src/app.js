@@ -9,9 +9,12 @@ const projectRoutes = require("./routes/project.route");
 const skillRoutes = require("./routes/skill.route");
 const userRoutes = require("./routes/user.route");
 
+router.use(express.json());
+
 router.use(cors({   
     origin: "http://localhost:5173"
 }));
+
 
 router.use("/profil", profilRoutes);
 router.use("/category", categoryRoutes);
@@ -20,7 +23,7 @@ router.use("/picture", pictureRoutes);
 router.use("/project", projectRoutes);
 router.use("/skill", skillRoutes);
 router.use("/user", userRoutes);
-
+    
 router.listen(3000, () => {
     console.log("Serveur démarré sur http://localhost:3000");
 });

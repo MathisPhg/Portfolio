@@ -78,6 +78,86 @@ npm run dev
 Le frontend est normalement accessible sur http://localhost:5173 et le backend
 sur http://localhost:3000.
     
+# Les Routes
+
+## Route faite
+
+Category :
+- **GET /** Récupère tout
+- **GET /:id** Récupère 1 Category a partir de l'id
+- **POST /** Crée une Category
+- **PUT /:id** Modifie une Category
+- **DELETE /:id** Supprime une Category
+
+Message :
+- **GET /** Récupère tout
+- **GET /:id** Récupère 1 Message a partir de l'id
+- **GET /search?q=:recherche&page=:page** Recherche des Messages
+- **POST /** Envoie un Message depuis le formulaire de Contact
+- **DELETE /:id** Supprime un Message
+
+Picture :
+- **GET /** Récupère tout
+
+Profil :
+- **GET /** Récupère tout
+- **PUT /** Modifie le Profil
+
+Project :
+- **GET /** Récupère tout
+
+Skill :
+- **GET /** Récupère tout
+
+User :
+- **GET /** Récupère tout
+
+
+## Route à faire 
+
+Category :
+
+Message :
+
+Picture :
+- **GET /:id** Récupère 1 Picture a partir de l'id
+- **GET /project/:id** Récupère les Pictures d'un Project
+- **POST /** Ajoute une Picture à un Project
+- **PUT /:id** Modifie une Picture
+- **DELETE /:id** Supprime une Picture
+
+Profil :
+- **GET /:id** Récupère 1 Profil à partir de l'id
+- **PUT /:id** Modifie le Profil
+
+Project :
+- **GET /:id** Récupère 1 Project a partir de l'id
+- **GET /category/:id** Récupère les Projects d'une Category
+- **GET /search?q=:recherche** Recherche des Projects par nom ou description
+- **POST /** Crée un Project
+- **PUT /:id** Modifie un Project
+- **DELETE /:id** Supprime un Project
+
+Skill :
+- **GET /:id** Récupère 1 Skill à partir de l'id
+- **GET /:id/projects** Récupère les Projects associés à une Skill
+- **POST /** Crée une Skill
+- **PUT /:id** Modifie une Skill
+- **DELETE /:id** Supprime une Skill
+
+User :
+- **GET /:id** Récupère 1 User à partir de l'id
+- **GET /search?q=:recherche** Recherche des Users
+- **POST /** Crée un User
+- **PUT /:id** Modifie un User
+- **DELETE /:id** Supprime un User
+
+Authentification :
+- **POST /login** Connecte un administrateur
+- **POST /logout** Déconnecte l'utilisateur
+- **GET /me** Récupère l'utilisateur connecté
+
+
 
 # Contenue Prevue des page
 
