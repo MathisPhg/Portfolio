@@ -1,7 +1,8 @@
 class User {
-    constructor(id, name, role) {
+    constructor(id, name, password, role) {
         this.id = id;
         this.name = name;
+        this.password = password;
         this.role = role;
     }
 
@@ -13,6 +14,10 @@ class User {
         return this.name;
     }
 
+    getPassword() {
+        return this.password;
+    }
+
     getRole() {
         return this.role;
     }
@@ -20,10 +25,15 @@ class User {
     setName(name) {
         this.name = name;
     }
+    
+    setPassword(password) {
+        this.password = password;
+    }
 
     setRole(role) {
         this.role = role;
     }
+
 }
 
 module.exports = User;
