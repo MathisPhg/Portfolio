@@ -113,6 +113,7 @@ User :
 - **GET /** Récupère tout
 
 
+
 ## Route à faire 
 
 Category :
@@ -122,28 +123,27 @@ Message :
 Picture :
 - **GET /:id** Récupère 1 Picture a partir de l'id
 - **GET /project/:id** Récupère les Pictures d'un Project
-- **POST /** Ajoute une Picture à un Project
+- **POST /** Ajoute une Picture à un Project ou au profil(NULL)
 - **PUT /:id** Modifie une Picture
 - **DELETE /:id** Supprime une Picture
 
 Profil :
-- **GET /:id** Récupère 1 Profil à partir de l'id
-- **PUT /:id** Modifie le Profil
+
 
 Project :
 - **GET /:id** Récupère 1 Project a partir de l'id
 - **GET /category/:id** Récupère les Projects d'une Category
-- **GET /search?q=:recherche** Recherche des Projects par nom ou description
+- **GET /skill/:id** Récupère les Projects associés à une Skill
+- **GET /search?q=:recherche&page=:page** Recherche des Projects par nom ou description
 - **POST /** Crée un Project
 - **PUT /:id** Modifie un Project
 - **DELETE /:id** Supprime un Project
 
 Skill :
 - **GET /:id** Récupère 1 Skill à partir de l'id
-- **GET /:id/projects** Récupère les Projects associés à une Skill
-- **POST /** Crée une Skill
-- **PUT /:id** Modifie une Skill
-- **DELETE /:id** Supprime une Skill
+- **POST /** Crée un Skill
+- **PUT /:id** Modifie un Skill
+- **DELETE /:id** Supprime un Skill
 
 User :
 - **GET /:id** Récupère 1 User à partir de l'id
@@ -155,7 +155,7 @@ User :
 Authentification :
 - **POST /login** Connecte un administrateur
 - **POST /logout** Déconnecte l'utilisateur
-- **GET /me** Récupère l'utilisateur connecté
+
 
 
 

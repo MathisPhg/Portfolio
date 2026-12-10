@@ -18,7 +18,7 @@ async function getById(id) {
         [id]
     );
 
-    if (result.affectedresult === 0) {
+    if (result.length === 0) {
         throw new Error("Aucun message trouvé");
     }
 
@@ -62,13 +62,11 @@ async function createMessage(message) {
 
 async function deleteMessage(id) {
 
-    console.log("repo call")
-
     const [result] = await db.query("DELETE FROM Message WHERE id = ?",
         [id]
     );
 
-    if (result.affectedresult === 0) {
+    if (result.affectedRows === 0) {
         throw new Error("Aucun message trouvé");
     }
 

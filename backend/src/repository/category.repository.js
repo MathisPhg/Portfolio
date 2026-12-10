@@ -29,7 +29,7 @@ async function updateCategory(category, id) {
         ]
     );
 
-    if (result.affectedresult === 0) {
+    if (result.affectedRows === 0) {
         throw new Error("Aucune Category trouvé");
     }
 
@@ -42,7 +42,7 @@ async function deleteCategory(id) {
         [id]
     );
 
-    if (result.affectedresult === 0) {
+    if (result.affectedRows === 0) {
         throw new Error("Aucune Category trouvé");
     }
 

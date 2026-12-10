@@ -31,6 +31,7 @@ async function updateProfil(profil) {
             Name = ?,
             Description = ?,
             Email = ?,
+            Phone = COALESCE(?, Phone),
             Github = ?,
             CV = ?,
             id_picture = ?
@@ -39,6 +40,7 @@ async function updateProfil(profil) {
             profil.name,
             profil.description,
             profil.email,
+            profil.phone ?? null,
             profil.github,
             profil.cv,
             profil.id_picture
